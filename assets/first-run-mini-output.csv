@@ -1,0 +1,2 @@
+ticker,company,topic,forward_statement,forward_date,target_period,actual_result,actual_date,verdict,time_status,counter_explanation,compliance_note
+PYPL,PayPal Holdings,FY2023 EPS guidance,"FY2023 GAAP EPS expected to be about $3.27; non-GAAP EPS expected to grow about 18% to about $4.87.",2023-02-09,FY2023,"FY2023 GAAP EPS was $3.84; non-GAAP EPS was $5.10.",2024-02-07,兑现,按期兑现,"Actual EPS exceeded the initial guidance, but this only verifies the disclosure; it does not prove future business quality or stock performance.",仅验证官方披露与后续结果，不构成买卖建议。

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Disclosure Backtest"
+  short_description: "回测公司历史披露是否被后续文件支持"
+  brand_color: "#14B8A6"
+  default_prompt: "Use $disclosure-backtest to verify whether a company's past guidance was later supported by official disclosures."
+
+policy:
+  allow_implicit_invocation: true
